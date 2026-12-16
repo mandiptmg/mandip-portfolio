@@ -1,0 +1,61 @@
+{
+  "eyebrow": "Testimonials",
+  "title": "Trusted by developers and agents",
+
+  "items": [
+    {
+      "id": 1,
+      "name": "Tarun Motiani",
+      "designation": "Senior Property Consultant",
+      "company": "Revo Real Estate, Dubai",
+      "image": "tarun",
+      "rating": 5,
+      "feedback": "The cinematic property videos transformed how I present listings to my clients. The quality, storytelling, and attention to detail helped me close deals faster."
+    },
+    {
+      "id": 2,
+      "name": "Manjit Roy",
+      "designation": "Real Estate Advisor",
+      "company": "Revo Real Estate, Dubai",
+      "image": "manjit",
+      "rating": 5,
+      "feedback": "Extremely professional and reliable. The walkthrough videos and reels boosted my online presence and brought in serious buyer inquiries."
+    },
+    {
+      "id": 3,
+      "name": "Kumar Abhinav",
+      "designation": "Property Consultant",
+      "company": "Revo Real Estate, Dubai",
+      "image": "abhinav",
+      "rating": 5,
+      "feedback": "High-quality edits with perfect pacing and music selection. My property listings now look premium and stand out in Dubai’s competitive market."
+    },
+    {
+      "id": 4,
+      "name": "Sajid Khan",
+      "designation": "Luxury Real Estate Agent",
+      "company": "Revo Real Estate, Dubai",
+      "image": "sajid",
+      "rating": 4,
+      "feedback": "From interior shots to exterior drone views, every video feels polished and professional. Clients are impressed even before site visits."
+    },
+    {
+      "id": 5,
+      "name": "Shafia",
+      "designation": "Client Relationship Manager",
+      "company": "Revo Real Estate, Dubai",
+      "image": "shafia",
+      "rating": 5,
+      "feedback": "Creative, fast, and always on brand. The social media reels significantly increased engagement and client trust."
+    },
+    {
+      "id": 6,
+      "name": "Arpit Singh",
+      "designation": "Property Consultant",
+      "company": "Revo Real Estate, Dubai",
+      "image": "arpit",
+      "rating": 5,
+      "feedback": "Excellent understanding of real estate marketing. The visuals help convey lifestyle, not just properties."
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "eyebrow": "Portfolio",
+  "title": "Selected work",
+  "intro": "A curated look at recent residential, commercial and architectural shoots.",
+  "featuredCount": 6,
+  "categories": [
+    "All",
+    "Residential",
+    "Commercial",
+    "Luxury Villas",
+    "Apartments",
+    "Interior Photography",
+    "Architectural Photography"
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "slug": "modern-luxury-villa",
+      "title": "Modern Luxury Villa",
+      "category": "Luxury Villas",
+      "location": "Dubai, UAE",
+      "year": 2025,
+      "image": "/images/villa-01.jpg",
+      "imageAlt": "Modern luxury villa lit at dusk with an infinity pool",
+      "description": "Contemporary luxury villa photography.",
+      "overview": "A cantilevered two-storey residence with floor-to-ceiling glazing and a long reflecting pool. The brief was a launch campaign for a private sale, so the imagery needed to feel calm, exclusive and unmistakably premium.",
+      "approach": "We shot the façade in the twenty minutes after sunset, balancing the warm interior glow against the deep blue sky. Interiors were captured at midday with flash blended into natural light, and a short drone sequence established the plot's privacy and views.",
+      "gallery": [
+        {
+          "src": "/images/modern-luxury-villa-1.jpg",
+          "alt": "Villa façade in golden evening light",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/images/modern-luxury-villa-2.jpg",
+          "alt": "Bright open-plan living room",
+          "width": 1200,
+          "height": 1500
+        },
+        {
+          "src": "/images/modern-luxury-villa-3.jpg",
+          "alt": "Aerial view of the villa and pool",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "id": 2,
+      "slug": "premium-apartment",
+      "title": "Premium Apartment",
+      "category": "Residential",
+      "location": "Abu Dhabi, UAE",
+      "year": 2025,
+      "image": "/images/apartment-01.jpg",
+      "imageAlt": "Warm living room with a large window and sofa",
+      "description": "Elegant interior and architectural photography.",
+      "overview": "A designer-furnished three-bedroom apartment on the Corniche, photographed for a boutique agency's flagship listing.",
+      "approach": "Shooting in two light conditions, bright daylight for the living areas and warm dusk for the balcony, gave the listing a sense of a full day lived in the space. Verticals were kept strictly straight and colours matched to the designer's palette.",
+      "gallery": [
+        {
+          "src": "/images/premium-apartment-1.jpg",
+          "alt": "Cool-toned living area with natural light",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/images/premium-apartment-2.jpg",
+          "alt": "Balcony at golden hour",
+          "width": 1200,
+          "height": 1500
+        },
+        {
+          "src": "/images/premium-apartment-3.jpg",
+          "alt": "Warm lounge with a coffee table",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "width": 1200,
+      "height": 1500
+    },
+    {
+      "id": 3,
+      "slug": "skyline-penthouse",
+      "title": "Skyline Penthouse",
+      "category": "Apartments",
+      "location": "Dubai Marina, UAE",
+      "year": 2024,
+      "image": "/images/skyline-penthouse-cover.jpg",
+      "imageAlt": "Night skyline seen from a penthouse balcony",
+      "description": "A penthouse photographed from day into night.",
+      "overview": "A corner penthouse with panoramic views of the Marina skyline. The story was the view, so every frame was composed to connect interior and city.",
+      "approach": "A single evening shoot moved from blue hour to full night, with exposure-blended frames keeping both the interior and the skyline detailed and natural.",
+      "gallery": [
+        {
+          "src": "/images/skyline-penthouse-1.jpg",
+          "alt": "Balcony at dusk with city lights",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/images/skyline-penthouse-2.jpg",
+          "alt": "Moody lounge interior at night",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/images/skyline-penthouse-3.jpg",
+          "alt": "Tower facade at golden hour",
+          "width": 1200,
+          "height": 1500
+        }
+      ],
+      "width": 1200,
+      "height": 1500
+    },
+    {
+      "id": 4,
+      "slug": "harbour-office-tower",
+      "title": "Harbour Office Tower",
+      "category": "Commercial",
+      "location": "Abu Dhabi, UAE",
+      "year": 2024,
+      "image": "/images/harbour-office-tower-cover.jpg",
+      "imageAlt": "Blue glass office tower against a clear sky",
+      "description": "Commercial tower exterior and lobby photography.",
+      "overview": "A Grade-A office tower photographed for leasing brochures and the developer's investor presentation.",
+      "approach": "The façade grid was shot with a tilt-shift lens for dead-straight lines, then paired with clean lobby and meeting-room interiors to show a complete workplace story.",
+      "gallery": [
+        {
+          "src": "/images/harbour-office-tower-1.jpg",
+          "alt": "Tower façade at golden hour",
+          "width": 1200,
+          "height": 1500
+        },
+        {
+          "src": "/images/harbour-office-tower-2.jpg",
+          "alt": "Glass podium and entrance",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/images/harbour-office-tower-3.jpg",
+          "alt": "Bright, modern office interior",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "id": 5,
+      "slug": "palm-retreat-residence",
+      "title": "Palm Retreat Residence",
+      "category": "Luxury Villas",
+      "location": "Palm Jumeirah, Dubai",
+      "year": 2025,
+      "image": "/images/palm-retreat-residence-cover.jpg",
+      "imageAlt": "Waterfront villa glowing in golden light",
+      "description": "A waterfront villa captured across a full day.",
+      "overview": "A six-bedroom waterfront residence with private beach access, photographed for a luxury brokerage's international campaign.",
+      "approach": "Golden-hour exteriors, a night sequence with the pool lit, and an aerial set to convey beachfront position.",
+      "gallery": [
+        {
+          "src": "/images/palm-retreat-residence-1.jpg",
+          "alt": "Villa illuminated at night",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/images/palm-retreat-residence-2.jpg",
+          "alt": "Aerial view of the property",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/images/palm-retreat-residence-3.jpg",
+          "alt": "Light-filled living space",
+          "width": 1200,
+          "height": 1500
+        }
+      ],
+      "width": 1400,
+      "height": 1400
+    },
+    {
+      "id": 6,
+      "slug": "minimalist-loft-interior",
+      "title": "Minimalist Loft Interior",
+      "category": "Interior Photography",
+      "location": "Downtown Dubai, UAE",
+      "year": 2024,
+      "image": "/images/minimalist-loft-interior-cover.jpg",
+      "imageAlt": "Cool-toned minimalist loft living room",
+      "description": "Quiet, pared-back interiors for a design studio.",
+      "overview": "A loft apartment styled by an award-winning interior studio, photographed for their portfolio and editorial submissions.",
+      "approach": "Slow, deliberate compositions with a restrained palette. Every frame was styled on set and lit to preserve the softness of the materials.",
+      "gallery": [
+        {
+          "src": "/images/minimalist-loft-interior-1.jpg",
+          "alt": "Warm lounge with natural light",
+          "width": 1200,
+          "height": 1500
+        },
+        {
+          "src": "/images/minimalist-loft-interior-2.jpg",
+          "alt": "Dark, moody evening interior",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/images/minimalist-loft-interior-3.jpg",
+          "alt": "Living room with artwork",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "id": 7,
+      "slug": "glass-pavilion-gallery",
+      "title": "Glass Pavilion Gallery",
+      "category": "Architectural Photography",
+      "location": "Sharjah, UAE",
+      "year": 2023,
+      "image": "/images/glass-pavilion-gallery-cover.jpg",
+      "imageAlt": "Glass pavilion with a concrete roof slab and lit entrance",
+      "description": "An art gallery pavilion in glass and concrete.",
+      "overview": "A cultural pavilion whose cantilevered concrete roof and glass walls were the architect's central gesture.",
+      "approach": "Photographed under soft overcast light to hold the concrete's tonality, then again at dusk to show the building glowing as a lantern.",
+      "gallery": [
+        {
+          "src": "/images/glass-pavilion-gallery-1.jpg",
+          "alt": "Pavilion at dusk",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/images/glass-pavilion-gallery-2.jpg",
+          "alt": "Glass façade detail",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/images/glass-pavilion-gallery-3.jpg",
+          "alt": "Gallery interior",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "width": 1200,
+      "height": 1500
+    },
+    {
+      "id": 8,
+      "slug": "family-courtyard-home",
+      "title": "Family Courtyard Home",
+      "category": "Residential",
+      "location": "Al Ain, UAE",
+      "year": 2023,
+      "image": "/images/family-courtyard-home-cover.jpg",
+      "imageAlt": "Contemporary family home in daylight",
+      "description": "A warm family home built around a courtyard.",
+      "overview": "A contemporary family residence with a central courtyard, photographed for a residential developer's showcase home.",
+      "approach": "Bright, welcoming daylight imagery with a lifestyle feel. Rooms were lightly styled to feel lived-in, and exteriors were captured in soft light to show materials accurately.",
+      "gallery": [
+        {
+          "src": "/images/family-courtyard-home-1.jpg",
+          "alt": "Home exterior under soft light",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/images/family-courtyard-home-2.jpg",
+          "alt": "Family living room",
+          "width": 1200,
+          "height": 1500
+        },
+        {
+          "src": "/images/family-courtyard-home-3.jpg",
+          "alt": "Open-plan lounge",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "width": 1600,
+      "height": 1067
+    }
+  ]
+}

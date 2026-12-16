@@ -1,0 +1,13 @@
+{
+  "eyebrow": "Why Choose Me",
+  "title": "Detail, craft and a dependable process",
+  "intro": "Listings that look better sell faster. Here is what you can expect on every shoot.",
+  "items": [
+    { "id": "equipment", "icon": "Camera", "title": "Professional Camera Equipment", "text": "Full-frame bodies, tilt-shift lenses, pro lighting and stabilised gimbals, so every frame is sharp and perfectly aligned." },
+    { "id": "editing", "icon": "Sparkles", "title": "High-Quality Image Editing", "text": "Careful exposure blending, colour correction and retouching for a natural, editorial finish." },
+    { "id": "detail", "icon": "Focus", "title": "Attention to Detail", "text": "Styled rooms, straight verticals and clean compositions. The small things buyers notice." },
+    { "id": "storytelling", "icon": "BookOpen", "title": "Creative Storytelling", "text": "Sequences that guide the viewer through a property the way a visit would unfold." },
+    { "id": "delivery", "icon": "Zap", "title": "Fast Project Delivery", "text": "Edited photos within 24–48 hours and video within five working days." },
+    { "id": "satisfaction", "icon": "ThumbsUp", "title": "Client Satisfaction", "text": "Clear communication, flexible scheduling and a revision round included with every package." }
+  ]
+}

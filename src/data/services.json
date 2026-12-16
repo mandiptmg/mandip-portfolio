@@ -1,0 +1,56 @@
+{
+  "eyebrow": "Services",
+  "title": "Visuals for every kind of property",
+  "intro": "From single-listing photography to full cinematic campaigns, every service is built around clean light, precise composition and fast delivery.",
+  "ctaLabel": "Explore Service",
+  "items": [
+    {
+      "id": "real-estate-photography",
+      "title": "Real Estate Photography",
+      "icon": "Camera",
+      "image": "/images/service-real-estate.jpg",
+      "imageAlt": "Exterior of a modern villa photographed at dusk",
+      "description": "Bright, balanced listing photography that shows every room at its best, shot in natural light and delivered edited and web-ready."
+    },
+    {
+      "id": "architectural-photography",
+      "title": "Architectural Photography",
+      "icon": "Building2",
+      "image": "/images/service-architectural.jpg",
+      "imageAlt": "Glass and concrete pavilion with a lit entrance",
+      "description": "Considered, perspective-corrected imagery that honours the design intent of architects and developers for portfolios, press and awards."
+    },
+    {
+      "id": "interior-photography",
+      "title": "Interior Photography",
+      "icon": "Sofa",
+      "image": "/images/service-interior.jpg",
+      "imageAlt": "Warm, minimal living room with a large window",
+      "description": "Styled and lit interiors with true-to-life colour and texture, ideal for designers, hospitality and premium listings."
+    },
+    {
+      "id": "property-videography",
+      "title": "Property Videography",
+      "icon": "Clapperboard",
+      "image": "/images/service-videography.jpg",
+      "imageAlt": "Cinematic interior frame with a play button overlay",
+      "description": "Cinematic walkthroughs and highlight reels with smooth gimbal movement, tasteful grading and licensed music."
+    },
+    {
+      "id": "drone-photography",
+      "title": "Drone Photography",
+      "icon": "Plane",
+      "image": "/images/service-drone.jpg",
+      "imageAlt": "Aerial view of a villa, pool and garden",
+      "description": "CAA-compliant aerial stills and video that reveal plot size, views and neighbourhood context from above."
+    },
+    {
+      "id": "virtual-property-tours",
+      "title": "Virtual Property Tours",
+      "icon": "Rotate3d",
+      "image": "/images/service-virtual-tour.jpg",
+      "imageAlt": "Interior with a 360-degree tour marker on the floor",
+      "description": "Immersive 360° tours that let remote buyers explore a property on any device, any time."
+    }
+  ]
+}

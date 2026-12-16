@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper font-body text-charcoal antialiased dark:bg-ink dark:text-white/80;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading text-ink dark:text-white;
+  }
+
+  ::selection {
+    background: #c6b89e;
+    color: #111;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c6b89e;
+    outline-offset: 3px;
+  }
+
+  img {
+    -webkit-user-drag: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .section-y {
+    @apply py-20 sm:py-28;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-medium uppercase tracking-luxe text-accent-dark dark:text-accent;
+  }
+
+  .field {
+    @apply w-full border border-ink/15 bg-white px-4 py-3.5 text-sm text-ink placeholder:text-muted/70 transition focus:border-accent-dark focus:outline-none focus:ring-1 focus:ring-accent-dark dark:border-white/15 dark:bg-white/5 dark:text-white dark:placeholder:text-white/35 dark:focus:border-accent dark:focus:ring-accent dark:[color-scheme:dark];
+  }
+
+  .field-error {
+    @apply border-red-500/70 focus:border-red-500 focus:ring-red-500 dark:border-red-400/70;
+  }
+}
+
+/* Swiper theming */
+.swiper-slide {
+  height: auto;
+}
+.swiper-pagination {
+  bottom: 0 !important;
+}
+.swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: #777;
+  opacity: 0.4;
+}
+.swiper-pagination-bullet-active {
+  background: #a8987a;
+  opacity: 1;
+  width: 24px;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+.dark .swiper-pagination-bullet {
+  background: #fff;
+}
+.dark .swiper-pagination-bullet-active {
+  background: #c6b89e;
+}
+
+/* Lightbox accent */
+.yarl__root {
+  --yarl__color_backdrop: rgba(10, 10, 10, 0.95);
+  --yarl__slide_captions_container_background: rgba(10, 10, 10, 0.55);
+}

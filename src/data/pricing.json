@@ -1,0 +1,69 @@
+{
+  "eyebrow": "Pricing",
+  "title": "Simple, transparent packages",
+  "intro": "Choose a package that fits your property. Every booking includes colour-corrected, web-and-print-ready files and one revision round.",
+  "ctaLabel": "Book Now",
+  "note": "Prices shown are starting rates for properties up to 4,000 sq ft in Dubai and Abu Dhabi. Travel beyond is quoted separately.",
+  "packages": [
+    {
+      "id": "essential",
+      "name": "Essential Photography",
+      "price": "AED 750",
+      "unit": "per property",
+      "featured": false,
+      "description": "Ideal for apartments and standard listings that need clean, bright imagery fast.",
+      "features": [
+        "Up to 20 edited photographs",
+        "1.5 hour on-site session",
+        "Interior and exterior coverage",
+        "24–48 hour delivery",
+        "Web and print resolution files"
+      ]
+    },
+    {
+      "id": "premium",
+      "name": "Premium Photography",
+      "price": "AED 1,450",
+      "unit": "per property",
+      "featured": true,
+      "description": "Our most popular package, with aerials and a twilight set to lift your listing.",
+      "features": [
+        "Up to 40 edited photographs",
+        "Drone aerial photographs",
+        "Twilight exterior set",
+        "30-second social reel",
+        "24-hour priority delivery"
+      ]
+    },
+    {
+      "id": "luxury",
+      "name": "Luxury Property Package",
+      "price": "AED 2,950",
+      "unit": "per property",
+      "featured": false,
+      "description": "A full cinematic campaign for high-end villas, penthouses and developments.",
+      "features": [
+        "Up to 60 edited photographs",
+        "Cinematic 2–3 minute property film",
+        "Drone photo and video",
+        "Interactive 360° virtual tour",
+        "Dedicated art direction on set"
+      ]
+    },
+    {
+      "id": "custom",
+      "name": "Custom Photography & Videography",
+      "price": "Custom",
+      "unit": "quote on request",
+      "featured": false,
+      "description": "Tailored coverage for developments, hotels, commercial towers and multi-day campaigns.",
+      "features": [
+        "Bespoke shot list and scope",
+        "Multi-property or multi-day shoots",
+        "Brand and campaign films",
+        "Licensing for advertising use",
+        "Project-based pricing"
+      ]
+    }
+  ]
+}

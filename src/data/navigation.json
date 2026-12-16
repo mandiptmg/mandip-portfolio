@@ -1,0 +1,10 @@
+{
+  "links": [
+    { "label": "Home", "path": "/" },
+    { "label": "Portfolio", "path": "/portfolio" },
+    { "label": "Services", "path": "/services" },
+    { "label": "About", "path": "/about" },
+    { "label": "Contact", "path": "/contact" }
+  ],
+  "cta": { "label": "Book a Shoot", "path": "/contact" }
+}

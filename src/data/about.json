@@ -1,0 +1,27 @@
+{
+  "eyebrow": "About",
+  "title": "The photographer behind the lens",
+  "image": "/images/photographer.jpeg",
+  "imageAlt": "Portrait of photographer Karma Lama holding a camera",
+  "name": "Karma Lama",
+  "role": "Real Estate Photographer & Videographer",
+  "introduction": [
+    "I'm Karma, a real estate photographer and cinematic videographer based in Dubai. For over a decade I've helped developers, brokerages and interior designers present their properties the way buyers want to see them: bright, honest and quietly aspirational.",
+    "My work sits between architecture and storytelling. A great listing image does more than document a room; it lets the viewer imagine a morning in it."
+  ],
+  "experience": {
+    "title": "Experience",
+    "text": "Since 2023 I've photographed everything from compact city apartments to waterfront estates and commercial towers, working with leading developers and boutique agencies across the Emirates."
+  },
+  "approach": {
+    "title": "Creative approach",
+    "text": "I shoot with natural light first, plan every session around the sun's path, and finish with restrained, colour-true editing. The result is a consistent, editorial look that makes listings stand out without feeling over-processed."
+  },
+  "cta": { "label": "Let's work together", "link": "/contact" },
+  "stats": [
+    { "id": "years", "label": "Years of Experience", "value": 4, "suffix": "+" },
+    { "id": "properties", "label": "Properties Captured", "value": 985, "suffix": "+" },
+    { "id": "clients", "label": "Happy Clients", "value": 62, "suffix": "+" },
+    { "id": "projects", "label": "Completed Projects", "value": 753, "suffix": "+" }
+  ]
+}
