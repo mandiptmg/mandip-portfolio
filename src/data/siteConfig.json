@@ -1,40 +1,44 @@
 {
-  "name": "Karma Lama Visuals",
-  "ownerName": "Karma Lama",
-  "tagline": "Real Estate Photography & Cinematic Visuals",
-  "logo": { "monogram": "KL", "text": "Karma Lama", "sub": "Visuals" },
-  "url": "https://www.karmalama.example",
-  "seo": {
-    "title": "Karma Lama Visuals — Real Estate Photography & Cinematic Visuals",
-    "titleTemplate": "%s | Karma Lama Visuals",
-    "description": "Premium real estate, architectural and interior photography, property videography and drone visuals for developers, agents and designers across the UAE.",
-    "ogImage": "/images/og-cover.jpg",
-    "keywords": "real estate photography, property videography, architectural photography, interior photography, drone photography, virtual tours, Dubai, Abu Dhabi"
+  "name": "Mandip Tamang",
+  "ownerName": "Mandip Tamang",
+  "tagline": "Front-End & Full-Stack Developer",
+  "logo": {
+    "monogram": "MT",
+    "text": "Mandip Tamang",
+    "sub": "Developer"
   },
+  "url": "https://mandiptamang.vercel.app",
+  "seo": {
+    "title": "Mandip Tamang — Front-End & Full-Stack Developer",
+    "titleTemplate": "%s | Mandip Tamang",
+    "description": "Mandip Tamang is a Front-End and Full-Stack Developer based in Dubai, UAE, specializing in React.js, TypeScript, JavaScript, Next.js, responsive web applications, frontend architecture, API integration, and scalable digital experiences.",
+    "ogImage": "/images/og-cover.jpg",
+    "keywords": "Mandip Tamang, Front-End Developer, Full-Stack Developer, React Developer, React.js, TypeScript Developer, JavaScript Developer, Next.js Developer, Redux Toolkit, TanStack Query, Laravel, PHP, Web Developer, Dubai Developer, UAE Developer"
+  },
+
   "contact": {
-    "email": "karmamonlamsangpo@gmail.com",
-    "phone": "+971 56 783 5189",
-    "phoneRaw": "+971567835189",
-    "whatsapp": "971567835189",
-    "address": "Business Bay, Dubai, United Arab Emirates",
-    "hours": "Sun – Thu · 9:00 – 18:00"
+    "email": "mandiptamang159@gmail.com",
+    "phone": "+971 50 983 4027",
+    "phoneRaw": "+971509834027",
+    "whatsapp": "971509834027",
+    "address": "Dubai, United Arab Emirates",
+    "availability": "Open to Front-End & Full-Stack Development Opportunities"
   },
   "social": [
     {
-      "platform": "instagram",
-      "label": "Instagram",
-      "url": "https://www.instagram.com/karmamonlamsangpo/profilecard/"
-    },
-
-    {
-      "platform": "tiktok",
-      "label": "TikTok",
-      "url": "https://www.tiktok.com/@karmamonlamsangpo9"
-    },
-    {
       "platform": "linkedin",
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/karma-lama-b8256b261/"
+      "url": "https://www.linkedin.com/in/mandip-tamang"
+    },
+    {
+      "platform": "github",
+      "label": "GitHub",
+      "url": "https://github.com/mandiptmg"
+    },
+    {
+      "platform": "portfolio",
+      "label": "Portfolio",
+      "url": "https://mandiptamang.vercel.app"
     }
   ]
 }
