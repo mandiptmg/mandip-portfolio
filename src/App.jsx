@@ -4,7 +4,6 @@ import Layout from '@/components/layout/Layout';
 import PageTransition from '@/components/common/PageTransition';
 import HomePage from '@/pages/HomePage';
 import PortfolioPage from '@/pages/PortfolioPage';
-import ProjectDetailsPage from '@/pages/ProjectDetailsPage';
 import ServicesPage from '@/pages/ServicesPage';
 import AboutPage from '@/pages/AboutPage';
 import ContactPage from '@/pages/ContactPage';
@@ -13,7 +12,6 @@ import NotFoundPage from '@/pages/NotFoundPage';
 const routes = [
   { path: '/', element: <HomePage /> },
   { path: '/portfolio', element: <PortfolioPage /> },
-  { path: '/portfolio/:slug', element: <ProjectDetailsPage /> },
   { path: '/services', element: <ServicesPage /> },
   { path: '/about', element: <AboutPage /> },
   { path: '/contact', element: <ContactPage /> },

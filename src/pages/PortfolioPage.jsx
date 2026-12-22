@@ -36,11 +36,12 @@ export default function PortfolioPage() {
 
   return (
     <>
+     
       <SEO
-        title="Portfolio"
-        path="/portfolio"
-        description="Browse residential, commercial, luxury villa, apartment, interior and architectural photography projects across the UAE."
-      />
+  title="Projects"
+  path="/portfolio"
+  description="Front-end and full-stack work by Mandip Tamang: web applications, websites, performance and accessibility projects using React and TypeScript."
+/>
       <PageBanner eyebrow={portfolio.eyebrow} title={portfolio.title} intro={portfolio.intro} />
 
       <section className="section-y" aria-label="Project gallery">
@@ -65,7 +66,7 @@ export default function PortfolioPage() {
 
           <div className="mt-14 text-center">
             <Button to="/contact" size="lg">
-              Book a Shoot
+             Get in Touch
             </Button>
           </div>
         </div>

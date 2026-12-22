@@ -11,7 +11,7 @@ export default function ServicesPage() {
       <SEO
         title="Services"
         path="/services"
-        description="Real estate, architectural and interior photography, property videography, drone photography and virtual tours."
+        description="Explore the services offered by Mandip Tamang, a front-end and full-stack developer specializing in React and TypeScript web applications, websites, performance and accessibility projects."
       />
       <PageBanner eyebrow={services.eyebrow} title={services.title} intro={services.intro} />
       <Services showHeading={false} />

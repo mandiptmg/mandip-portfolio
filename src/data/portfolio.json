@@ -1,295 +1,103 @@
 {
   "eyebrow": "Portfolio",
   "title": "Selected work",
-  "intro": "A curated look at recent residential, commercial and architectural shoots.",
+  "intro": "Highlights from my work across web applications, websites, performance and accessibility.",
   "featuredCount": 6,
-  "categories": [
-    "All",
-    "Residential",
-    "Commercial",
-    "Luxury Villas",
-    "Apartments",
-    "Interior Photography",
-    "Architectural Photography"
-  ],
+  "categories": ["All", "Web Applications", "Websites", "Performance", "Accessibility"],
   "projects": [
     {
       "id": 1,
-      "slug": "modern-luxury-villa",
-      "title": "Modern Luxury Villa",
-      "category": "Luxury Villas",
-      "location": "Dubai, UAE",
+      "slug": "grid-performance",
+      "title": "Data Grid Performance",
+      "category": "Performance",
+      "location": "Excellence Code, Dubai",
       "year": 2025,
-      "image": "/images/villa-01.jpg",
-      "imageAlt": "Modern luxury villa lit at dusk with an infinity pool",
-      "description": "Contemporary luxury villa photography.",
-      "overview": "A cantilevered two-storey residence with floor-to-ceiling glazing and a long reflecting pool. The brief was a launch campaign for a private sale, so the imagery needed to feel calm, exclusive and unmistakably premium.",
-      "approach": "We shot the façade in the twenty minutes after sunset, balancing the warm interior glow against the deep blue sky. Interiors were captured at midday with flash blended into natural light, and a short drone sequence established the plot's privacy and views.",
-      "gallery": [
-        {
-          "src": "/images/modern-luxury-villa-1.jpg",
-          "alt": "Villa façade in golden evening light",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "src": "/images/modern-luxury-villa-2.jpg",
-          "alt": "Bright open-plan living room",
-          "width": 1200,
-          "height": 1500
-        },
-        {
-          "src": "/images/modern-luxury-villa-3.jpg",
-          "alt": "Aerial view of the villa and pool",
-          "width": 1600,
-          "height": 1067
-        }
-      ],
+      "image": "/images/project-grid.jpg",
+      "imageAlt": "Illustration of a data grid",
+      "description": "Faster, smoother rendering for a data-heavy grid.",
+      "overview": "Improving the responsiveness of grid views that handle many rows and columns.",
+      "approach": "I used row and column virtualisation, code splitting and Web Workers, and monitored results in Datadog RUM. INP fell from 480 ms to 190 ms.",
+      "gallery": [],
       "width": 1600,
       "height": 1067
     },
     {
       "id": 2,
-      "slug": "premium-apartment",
-      "title": "Premium Apartment",
-      "category": "Residential",
-      "location": "Abu Dhabi, UAE",
+      "slug": "record-detail-components",
+      "title": "Reusable Record Components",
+      "category": "Web Applications",
+      "location": "Excellence Code, Dubai",
       "year": 2025,
-      "image": "/images/apartment-01.jpg",
-      "imageAlt": "Warm living room with a large window and sofa",
-      "description": "Elegant interior and architectural photography.",
-      "overview": "A designer-furnished three-bedroom apartment on the Corniche, photographed for a boutique agency's flagship listing.",
-      "approach": "Shooting in two light conditions, bright daylight for the living areas and warm dusk for the balcony, gave the listing a sense of a full day lived in the space. Verticals were kept strictly straight and colours matched to the designer's palette.",
-      "gallery": [
-        {
-          "src": "/images/premium-apartment-1.jpg",
-          "alt": "Cool-toned living area with natural light",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "src": "/images/premium-apartment-2.jpg",
-          "alt": "Balcony at golden hour",
-          "width": 1200,
-          "height": 1500
-        },
-        {
-          "src": "/images/premium-apartment-3.jpg",
-          "alt": "Warm lounge with a coffee table",
-          "width": 1600,
-          "height": 1067
-        }
-      ],
+      "image": "/images/project-records.jpg",
+      "imageAlt": "Illustration of a record detail panel",
+      "description": "Reusable React and TypeScript record views.",
+      "overview": "Rebuilt record detail components supporting linked records, attachments and date fields across multiple interfaces.",
+      "approach": "A shared, typed component structure reduced new field development time from 3 weeks to 6 days.",
+      "gallery": [],
       "width": 1200,
       "height": 1500
     },
     {
       "id": 3,
-      "slug": "skyline-penthouse",
-      "title": "Skyline Penthouse",
-      "category": "Apartments",
-      "location": "Dubai Marina, UAE",
-      "year": 2024,
-      "image": "/images/skyline-penthouse-cover.jpg",
-      "imageAlt": "Night skyline seen from a penthouse balcony",
-      "description": "A penthouse photographed from day into night.",
-      "overview": "A corner penthouse with panoramic views of the Marina skyline. The story was the view, so every frame was composed to connect interior and city.",
-      "approach": "A single evening shoot moved from blue hour to full night, with exposure-blended frames keeping both the interior and the skyline detailed and natural.",
-      "gallery": [
-        {
-          "src": "/images/skyline-penthouse-1.jpg",
-          "alt": "Balcony at dusk with city lights",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "src": "/images/skyline-penthouse-2.jpg",
-          "alt": "Moody lounge interior at night",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "src": "/images/skyline-penthouse-3.jpg",
-          "alt": "Tower facade at golden hour",
-          "width": 1200,
-          "height": 1500
-        }
-      ],
-      "width": 1200,
-      "height": 1500
-    },
-    {
-      "id": 4,
-      "slug": "harbour-office-tower",
-      "title": "Harbour Office Tower",
-      "category": "Commercial",
-      "location": "Abu Dhabi, UAE",
-      "year": 2024,
-      "image": "/images/harbour-office-tower-cover.jpg",
-      "imageAlt": "Blue glass office tower against a clear sky",
-      "description": "Commercial tower exterior and lobby photography.",
-      "overview": "A Grade-A office tower photographed for leasing brochures and the developer's investor presentation.",
-      "approach": "The façade grid was shot with a tilt-shift lens for dead-straight lines, then paired with clean lobby and meeting-room interiors to show a complete workplace story.",
-      "gallery": [
-        {
-          "src": "/images/harbour-office-tower-1.jpg",
-          "alt": "Tower façade at golden hour",
-          "width": 1200,
-          "height": 1500
-        },
-        {
-          "src": "/images/harbour-office-tower-2.jpg",
-          "alt": "Glass podium and entrance",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "src": "/images/harbour-office-tower-3.jpg",
-          "alt": "Bright, modern office interior",
-          "width": 1600,
-          "height": 1067
-        }
-      ],
+      "slug": "api-sync",
+      "title": "API and Sync Integrations",
+      "category": "Web Applications",
+      "location": "Excellence Code, Dubai",
+      "year": 2025,
+      "image": "/images/project-api.jpg",
+      "imageAlt": "Diagram of an app syncing with an API",
+      "description": "Typed GraphQL and REST integrations.",
+      "overview": "Integrations for automation and synchronisation features.",
+      "approach": "I added retries, pagination and optimistic updates, reducing failed save requests from 2.4% to 0.3%.",
+      "gallery": [],
       "width": 1600,
       "height": 1067
     },
     {
-      "id": 5,
-      "slug": "palm-retreat-residence",
-      "title": "Palm Retreat Residence",
-      "category": "Luxury Villas",
-      "location": "Palm Jumeirah, Dubai",
+      "id": 4,
+      "slug": "accessible-interfaces",
+      "title": "Accessible Grids and Forms",
+      "category": "Accessibility",
+      "location": "Excellence Code, Dubai",
       "year": 2025,
-      "image": "/images/palm-retreat-residence-cover.jpg",
-      "imageAlt": "Waterfront villa glowing in golden light",
-      "description": "A waterfront villa captured across a full day.",
-      "overview": "A six-bedroom waterfront residence with private beach access, photographed for a luxury brokerage's international campaign.",
-      "approach": "Golden-hour exteriors, a night sequence with the pool lit, and an aerial set to convey beachfront position.",
-      "gallery": [
-        {
-          "src": "/images/palm-retreat-residence-1.jpg",
-          "alt": "Villa illuminated at night",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "src": "/images/palm-retreat-residence-2.jpg",
-          "alt": "Aerial view of the property",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "src": "/images/palm-retreat-residence-3.jpg",
-          "alt": "Light-filled living space",
-          "width": 1200,
-          "height": 1500
-        }
-      ],
+      "image": "/images/project-accessibility.jpg",
+      "imageAlt": "Form field with a visible focus outline",
+      "description": "WCAG 2.2 AA improvements for complex interfaces.",
+      "overview": "Making grid and form interfaces usable with keyboards and screen readers.",
+      "approach": "I improved focus management, keyboard navigation and ARIA grid roles, and tested with axe and VoiceOver. 94% of third-party audit issues were resolved.",
+      "gallery": [],
+      "width": 1200,
+      "height": 1500
+    },
+    {
+      "id": 5,
+      "slug": "client-websites",
+      "title": "Client Business Websites",
+      "category": "Websites",
+      "location": "Prabhu Management, Kathmandu",
+      "year": 2024,
+      "image": "/images/project-client-sites.jpg",
+      "imageAlt": "Responsive website shown on several screen sizes",
+      "description": "Responsive websites with SEO best practices.",
+      "overview": "Built and maintained client websites, with support for PHP and MySQL back ends.",
+      "approach": "I used HTML5, Tailwind CSS and JavaScript and worked directly with clients. SEO work contributed to a 15% rise in organic traffic across key accounts.",
+      "gallery": [],
       "width": 1400,
       "height": 1400
     },
     {
       "id": 6,
-      "slug": "minimalist-loft-interior",
-      "title": "Minimalist Loft Interior",
-      "category": "Interior Photography",
-      "location": "Downtown Dubai, UAE",
-      "year": 2024,
-      "image": "/images/minimalist-loft-interior-cover.jpg",
-      "imageAlt": "Cool-toned minimalist loft living room",
-      "description": "Quiet, pared-back interiors for a design studio.",
-      "overview": "A loft apartment styled by an award-winning interior studio, photographed for their portfolio and editorial submissions.",
-      "approach": "Slow, deliberate compositions with a restrained palette. Every frame was styled on set and lit to preserve the softness of the materials.",
-      "gallery": [
-        {
-          "src": "/images/minimalist-loft-interior-1.jpg",
-          "alt": "Warm lounge with natural light",
-          "width": 1200,
-          "height": 1500
-        },
-        {
-          "src": "/images/minimalist-loft-interior-2.jpg",
-          "alt": "Dark, moody evening interior",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "src": "/images/minimalist-loft-interior-3.jpg",
-          "alt": "Living room with artwork",
-          "width": 1600,
-          "height": 1067
-        }
-      ],
-      "width": 1600,
-      "height": 1067
-    },
-    {
-      "id": 7,
-      "slug": "glass-pavilion-gallery",
-      "title": "Glass Pavilion Gallery",
-      "category": "Architectural Photography",
-      "location": "Sharjah, UAE",
-      "year": 2023,
-      "image": "/images/glass-pavilion-gallery-cover.jpg",
-      "imageAlt": "Glass pavilion with a concrete roof slab and lit entrance",
-      "description": "An art gallery pavilion in glass and concrete.",
-      "overview": "A cultural pavilion whose cantilevered concrete roof and glass walls were the architect's central gesture.",
-      "approach": "Photographed under soft overcast light to hold the concrete's tonality, then again at dusk to show the building glowing as a lantern.",
-      "gallery": [
-        {
-          "src": "/images/glass-pavilion-gallery-1.jpg",
-          "alt": "Pavilion at dusk",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "src": "/images/glass-pavilion-gallery-2.jpg",
-          "alt": "Glass façade detail",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "src": "/images/glass-pavilion-gallery-3.jpg",
-          "alt": "Gallery interior",
-          "width": 1600,
-          "height": 1067
-        }
-      ],
-      "width": 1200,
-      "height": 1500
-    },
-    {
-      "id": 8,
-      "slug": "family-courtyard-home",
-      "title": "Family Courtyard Home",
-      "category": "Residential",
-      "location": "Al Ain, UAE",
-      "year": 2023,
-      "image": "/images/family-courtyard-home-cover.jpg",
-      "imageAlt": "Contemporary family home in daylight",
-      "description": "A warm family home built around a courtyard.",
-      "overview": "A contemporary family residence with a central courtyard, photographed for a residential developer's showcase home.",
-      "approach": "Bright, welcoming daylight imagery with a lifestyle feel. Rooms were lightly styled to feel lived-in, and exteriors were captured in soft light to show materials accurately.",
-      "gallery": [
-        {
-          "src": "/images/family-courtyard-home-1.jpg",
-          "alt": "Home exterior under soft light",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "src": "/images/family-courtyard-home-2.jpg",
-          "alt": "Family living room",
-          "width": 1200,
-          "height": 1500
-        },
-        {
-          "src": "/images/family-courtyard-home-3.jpg",
-          "alt": "Open-plan lounge",
-          "width": 1600,
-          "height": 1067
-        }
-      ],
+      "slug": "developer-portfolio",
+      "title": "Developer Portfolio",
+      "category": "Websites",
+      "location": "Personal project",
+      "year": 2026,
+      "image": "/images/project-portfolio.jpg",
+      "imageAlt": "Home page of Mandip Tamang's portfolio",
+      "description": "This portfolio, built with React.",
+      "overview": "A responsive portfolio with content managed through JSON files.",
+      "approach": "Built with React, Tailwind CSS and Framer Motion, with form validation using React Hook Form and Zod.",
+      "gallery": [],
       "width": 1600,
       "height": 1067
     }

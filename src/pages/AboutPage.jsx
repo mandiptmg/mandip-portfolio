@@ -11,7 +11,8 @@ export default function AboutPage() {
       <SEO
         title="About"
         path="/about"
-        description="Meet Karim Haddad, a Dubai-based real estate photographer and cinematic videographer with over a decade of experience."
+        description="Learn more about Mandip Tamang, a front-end and full-stack developer specializing in React and TypeScript web applications, websites, performance and accessibility projects."
+      
       />
       <PageBanner eyebrow={about.eyebrow} title={about.title} />
       <About showHeading={false} />
