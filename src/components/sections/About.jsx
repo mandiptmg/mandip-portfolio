@@ -4,6 +4,8 @@ import Button from "@/components/common/Button";
 import LazyImage from "@/components/common/LazyImage";
 import Reveal from "@/components/common/Reveal";
 import about from "@/data/about.json";
+import Skills from '@/components/sections/Skills';
+
 
 function Stat({ value, suffix = "", label }) {
   const ref = useRef(null);
@@ -37,7 +39,7 @@ function Stat({ value, suffix = "", label }) {
 
 export default function About({ showHeading = true }) {
   return (
-    <section id="about" className="section-y" aria-label={about.title}>
+    <section id="about" className="pt-20 sm:pt-28" aria-label={about.title}>
       <div className="container-x">
         <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-20">
           <Reveal className="lg:col-span-5">
@@ -120,7 +122,10 @@ export default function About({ showHeading = true }) {
             <Stat key={stat.id} {...stat} />
           ))}
         </dl>
+
       </div>
+          <Skills />
+
     </section>
   );
 }

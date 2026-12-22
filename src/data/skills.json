@@ -1,0 +1,14 @@
+{
+  "eyebrow": "Technical Skills",
+  "title": "The tools I build with",
+  "groups": [
+    { "label": "Languages", "items": ["JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3", "PHP", "Java"] },
+    { "label": "Frontend", "items": ["React.js", "Next.js", "Tailwind CSS", "Material UI", "Sass / SCSS"] },
+    { "label": "State", "items": ["Redux Toolkit", "TanStack Query"] },
+    { "label": "Backend & Data", "items": ["Laravel", "Spring Boot", "MySQL", "MongoDB", "PostgreSQL", "JWT", "OAuth 2.0"] },
+    { "label": "API", "items": ["REST APIs", "GraphQL", "JSON", "Postman"] },
+    { "label": "Testing", "items": ["Jest", "React Testing Library", "Playwright"] },
+    { "label": "Performance & A11y", "items": ["Lighthouse", "Core Web Vitals", "Chrome DevTools", "Web Workers", "WCAG", "ARIA"] },
+    { "label": "Tools & Practices", "items": ["Git", "GitHub", "VS Code", "Figma", "Vite", "Webpack", "Storybook", "Sentry", "Agile Scrum", "CI/CD"] }
+  ]
+}
