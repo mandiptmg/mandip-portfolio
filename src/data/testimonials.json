@@ -1,61 +1,89 @@
+
 {
   "eyebrow": "Testimonials",
-  "title": "Trusted by developers and agents",
+  "title": "What People Say About My Work",
 
   "items": [
     {
       "id": 1,
-      "name": "Tarun Motiani",
-      "designation": "Senior Property Consultant",
-      "company": "Revo Real Estate, Dubai",
-      "image": "tarun",
+      "name": "Suman Gurung",
+      "designation": "Business Owner",
+      "company": "Kathmandu, Nepal",
+      "image": "suman",
       "rating": 5,
-      "feedback": "The cinematic property videos transformed how I present listings to my clients. The quality, storytelling, and attention to detail helped me close deals faster."
+      "feedback": "Excellent work and great attention to detail. The website was modern, responsive, and easy to use. Communication throughout the project was smooth and professional."
     },
     {
       "id": 2,
-      "name": "Manjit Roy",
-      "designation": "Real Estate Advisor",
-      "company": "Revo Real Estate, Dubai",
-      "image": "manjit",
+      "name": "Rahul Sharma",
+      "designation": "Startup Founder",
+      "company": "Bangalore, India",
+      "image": "rahul",
       "rating": 5,
-      "feedback": "Extremely professional and reliable. The walkthrough videos and reels boosted my online presence and brought in serious buyer inquiries."
+      "feedback": "Really impressed with the quality of development. The application works smoothly, the interface looks clean, and everything was delivered with great attention to detail."
     },
     {
       "id": 3,
-      "name": "Kumar Abhinav",
-      "designation": "Property Consultant",
-      "company": "Revo Real Estate, Dubai",
-      "image": "abhinav",
+      "name": "Daniel Wilson",
+      "designation": "Digital Marketing Manager",
+      "company": "London, United Kingdom",
+      "image": "daniel",
       "rating": 5,
-      "feedback": "High-quality edits with perfect pacing and music selection. My property listings now look premium and stand out in Dubai’s competitive market."
+      "feedback": "A reliable developer with a strong understanding of modern web technologies. The website looks professional, performs well, and works seamlessly across devices."
     },
     {
       "id": 4,
-      "name": "Sajid Khan",
-      "designation": "Luxury Real Estate Agent",
-      "company": "Revo Real Estate, Dubai",
-      "image": "sajid",
-      "rating": 4,
-      "feedback": "From interior shots to exterior drone views, every video feels polished and professional. Clients are impressed even before site visits."
+      "name": "Prakash Tamang",
+      "designation": "Entrepreneur",
+      "company": "Pokhara, Nepal",
+      "image": "prakash",
+      "rating": 5,
+      "feedback": "Very professional and easy to work with. He understood the requirements quickly and turned our ideas into a functional and visually appealing website."
     },
     {
       "id": 5,
-      "name": "Shafia",
-      "designation": "Client Relationship Manager",
-      "company": "Revo Real Estate, Dubai",
-      "image": "shafia",
+      "name": "Priya Nair",
+      "designation": "Product Manager",
+      "company": "Dubai, UAE",
+      "image": "priya",
       "rating": 5,
-      "feedback": "Creative, fast, and always on brand. The social media reels significantly increased engagement and client trust."
+      "feedback": "Great problem-solving skills and a good eye for UI details. The website is responsive, well-structured, and provides a smooth user experience."
     },
     {
       "id": 6,
-      "name": "Arpit Singh",
-      "designation": "Property Consultant",
-      "company": "Revo Real Estate, Dubai",
-      "image": "arpit",
+      "name": "Arjun Mehta",
+      "designation": "Software Engineer",
+      "company": "Mumbai, India",
+      "image": "arjun",
       "rating": 5,
-      "feedback": "Excellent understanding of real estate marketing. The visuals help convey lifestyle, not just properties."
+      "feedback": "Impressive development skills and clean implementation. The project was handled efficiently, with good communication and a strong focus on functionality."
+    },
+    {
+      "id": 7,
+      "name": "Michael Anderson",
+      "designation": "Business Consultant",
+      "company": "Sydney, Australia",
+      "image": "michael",
+      "rating": 5,
+      "feedback": "A talented developer who understands both design and functionality. The final website was polished, intuitive, and aligned perfectly with our business requirements."
+    },
+    {
+      "id": 8,
+      "name": "Ramesh Karki",
+      "designation": "Digital Business Owner",
+      "company": "Abu Dhabi, UAE",
+      "image": "ramesh",
+      "rating": 5,
+      "feedback": "Very satisfied with the overall experience. From the initial concept to the final implementation, everything was handled professionally."
+    },
+    {
+      "id": 9,
+      "name": "Sofia Martinez",
+      "designation": "Creative Director",
+      "company": "Madrid, Spain",
+      "image": "sofia",
+      "rating": 5,
+      "feedback": "Great combination of technical knowledge and creative thinking. The website has a beautiful interface, smooth interactions, and excellent responsiveness."
     }
   ]
 }

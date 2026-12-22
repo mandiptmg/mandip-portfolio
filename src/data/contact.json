@@ -1,41 +1,41 @@
 {
   "eyebrow": "Contact",
-  "title": "Let's capture your property",
-  "intro": "Tell me about the property and your timeline. I'll reply within one working day with availability and a tailored quote.",
+  "title": "Let's build something together",
+  "intro": "Have a role, project or idea in mind? Tell me about it and your timeline. I'll reply within one working day.",
   "infoTitle": "Get in touch",
   "whatsapp": {
     "label": "Chat on WhatsApp",
-    "message": "Hello, I'd like to book a real estate photography session."
+    "message": "Hello Mandip, I saw your portfolio and I'd like to discuss an opportunity."
   },
   "labels": {
     "name": "Full name",
     "email": "Email address",
     "phone": "Phone number",
-    "propertyType": "Property type",
-    "location": "Property location",
-    "date": "Preferred booking date",
+    "propertyType": "Enquiry type",
+    "location": "Company or location",
+    "date": "Preferred start date",
     "message": "Message",
-    "submit": "Send Enquiry",
+    "submit": "Send Message",
     "sending": "Sending…"
   },
   "placeholders": {
     "name": "Your name",
     "email": "you@company.com",
     "phone": "+971 50 000 0000",
-    "propertyType": "Select a property type",
-    "location": "e.g. Dubai Hills Estate",
-    "message": "Tell me about the property, the services you need and any deadlines."
+    "propertyType": "Select an enquiry type",
+    "location": "e.g. Acme Ltd, Dubai",
+    "message": "Tell me about the role or project, the tech stack and any deadlines."
   },
   "propertyTypes": [
-    "Apartment",
-    "Villa",
-    "Townhouse",
-    "Penthouse",
-    "Commercial Property",
-    "Hotel / Hospitality",
-    "Development / Off-plan",
+    "Full-time Role",
+    "Contract Role",
+    "Freelance Project",
+    "Website / Landing Page",
+    "Web Application",
+    "Frontend Consultation",
+    "Collaboration",
     "Other"
   ],
-  "successMessage": "Thank you! Your enquiry has been sent and I'll be in touch within one working day.",
-  "fallbackMessage": "Your email app should now open with your enquiry ready to send."
+  "successMessage": "Thank you! Your message has been sent and I'll be in touch within one working day.",
+  "fallbackMessage": "Your email app should now open with your message ready to send."
 }

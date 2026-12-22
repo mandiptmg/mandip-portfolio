@@ -1,56 +1,56 @@
 {
   "eyebrow": "Services",
-  "title": "Visuals for every kind of property",
-  "intro": "From single-listing photography to full cinematic campaigns, every service is built around clean light, precise composition and fast delivery.",
-  "ctaLabel": "Explore Service",
+  "title": "What I can build for you",
+  "intro": "From responsive websites to complex web applications, I focus on reusable components, strong performance and accessible user experiences.",
+  "ctaLabel": "Discuss Project",
   "items": [
     {
-      "id": "real-estate-photography",
-      "title": "Real Estate Photography",
-      "icon": "Camera",
-      "image": "/images/service-real-estate.jpg",
-      "imageAlt": "Exterior of a modern villa photographed at dusk",
-      "description": "Bright, balanced listing photography that shows every room at its best, shot in natural light and delivered edited and web-ready."
+      "id": "frontend-development",
+      "title": "Front-End Development",
+      "icon": "Code",
+      "image": "/images/service-frontend.jpg",
+      "imageAlt": "Code editor showing a React component",
+      "description": "Responsive, scalable interfaces built with React, Next.js, TypeScript and Tailwind CSS, using reusable components."
     },
     {
-      "id": "architectural-photography",
-      "title": "Architectural Photography",
-      "icon": "Building2",
-      "image": "/images/service-architectural.jpg",
-      "imageAlt": "Glass and concrete pavilion with a lit entrance",
-      "description": "Considered, perspective-corrected imagery that honours the design intent of architects and developers for portfolios, press and awards."
+      "id": "web-applications",
+      "title": "Web Applications & Dashboards",
+      "icon": "LayoutDashboard",
+      "image": "/images/service-web-apps.jpg",
+      "imageAlt": "Web dashboard with a data grid and filters",
+      "description": "Data-heavy dashboards and business tools with clean state management using Redux Toolkit and TanStack Query."
     },
     {
-      "id": "interior-photography",
-      "title": "Interior Photography",
-      "icon": "Sofa",
-      "image": "/images/service-interior.jpg",
-      "imageAlt": "Warm, minimal living room with a large window",
-      "description": "Styled and lit interiors with true-to-life colour and texture, ideal for designers, hospitality and premium listings."
+      "id": "api-integration",
+      "title": "API Integration",
+      "icon": "Plug",
+      "image": "/images/service-api.jpg",
+      "imageAlt": "Diagram of a web app connected to an API",
+      "description": "Reliable REST and GraphQL integrations with typed data, pagination, retries and optimistic updates."
     },
     {
-      "id": "property-videography",
-      "title": "Property Videography",
-      "icon": "Clapperboard",
-      "image": "/images/service-videography.jpg",
-      "imageAlt": "Cinematic interior frame with a play button overlay",
-      "description": "Cinematic walkthroughs and highlight reels with smooth gimbal movement, tasteful grading and licensed music."
+      "id": "performance-optimization",
+      "title": "Performance Optimisation",
+      "icon": "Gauge",
+      "image": "/images/service-performance.jpg",
+      "imageAlt": "Website performance report with speed metrics",
+      "description": "Faster pages and smoother interactions through code splitting, virtualisation, Web Workers and Core Web Vitals monitoring."
     },
     {
-      "id": "drone-photography",
-      "title": "Drone Photography",
-      "icon": "Plane",
-      "image": "/images/service-drone.jpg",
-      "imageAlt": "Aerial view of a villa, pool and garden",
-      "description": "CAA-compliant aerial stills and video that reveal plot size, views and neighbourhood context from above."
+      "id": "web-accessibility",
+      "title": "Web Accessibility",
+      "icon": "Accessibility",
+      "image": "/images/service-accessibility.jpg",
+      "imageAlt": "Web form with a visible keyboard focus outline",
+      "description": "WCAG 2.2 AA improvements including keyboard navigation, focus management, ARIA and screen reader testing."
     },
     {
-      "id": "virtual-property-tours",
-      "title": "Virtual Property Tours",
-      "icon": "Rotate3d",
-      "image": "/images/service-virtual-tour.jpg",
-      "imageAlt": "Interior with a 360-degree tour marker on the floor",
-      "description": "Immersive 360° tours that let remote buyers explore a property on any device, any time."
+      "id": "full-stack-development",
+      "title": "Full-Stack Development",
+      "icon": "Server",
+      "image": "/images/service-full-stack.jpg",
+      "imageAlt": "Server and database connected to a web interface",
+      "description": "Back-end features with Laravel or Spring Boot, secure authentication and MySQL, PostgreSQL or MongoDB databases."
     }
   ]
 }

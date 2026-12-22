@@ -1,4 +1,4 @@
-import { Clock, Mail, MapPin, Phone } from 'lucide-react';
+import { Briefcase, Mail, MapPin, Phone } from 'lucide-react';
 import Button from '@/components/common/Button';
 import { SocialIcon } from '@/components/common/Icon';
 import Reveal from '@/components/common/Reveal';
@@ -14,8 +14,8 @@ const info = siteConfig.contact;
 const details = [
   { id: 'email', icon: Mail, label: 'Email', value: info.email, href: `mailto:${info.email}` },
   { id: 'phone', icon: Phone, label: 'Phone', value: info.phone, href: `tel:${info.phoneRaw}` },
-  { id: 'address', icon: MapPin, label: 'Studio', value: info.address },
-  { id: 'hours', icon: Clock, label: 'Hours', value: info.hours },
+  { id: 'location', icon: MapPin, label: 'Location', value: info.address },
+  { id: 'availability', icon: Briefcase, label: 'Availability', value: info.availability },
 ];
 
 export default function Contact({ showHeading = true }) {

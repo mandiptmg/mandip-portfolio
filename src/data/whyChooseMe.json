@@ -1,13 +1,13 @@
 {
   "eyebrow": "Why Choose Me",
-  "title": "Detail, craft and a dependable process",
-  "intro": "Listings that look better sell faster. Here is what you can expect on every shoot.",
+  "title": "Clean code, strong performance and a reliable process",
+  "intro": "A better interface makes a product easier to use. Here is what you can expect when we work together.",
   "items": [
-    { "id": "equipment", "icon": "Camera", "title": "Professional Camera Equipment", "text": "Full-frame bodies, tilt-shift lenses, pro lighting and stabilised gimbals, so every frame is sharp and perfectly aligned." },
-    { "id": "editing", "icon": "Sparkles", "title": "High-Quality Image Editing", "text": "Careful exposure blending, colour correction and retouching for a natural, editorial finish." },
-    { "id": "detail", "icon": "Focus", "title": "Attention to Detail", "text": "Styled rooms, straight verticals and clean compositions. The small things buyers notice." },
-    { "id": "storytelling", "icon": "BookOpen", "title": "Creative Storytelling", "text": "Sequences that guide the viewer through a property the way a visit would unfold." },
-    { "id": "delivery", "icon": "Zap", "title": "Fast Project Delivery", "text": "Edited photos within 24–48 hours and video within five working days." },
-    { "id": "satisfaction", "icon": "ThumbsUp", "title": "Client Satisfaction", "text": "Clear communication, flexible scheduling and a revision round included with every package." }
+    { "id": "code", "icon": "Code", "title": "Clean, Reusable Code", "text": "Typed React components with a clear structure that your team can maintain and extend." },
+    { "id": "performance", "icon": "Gauge", "title": "Performance Focused", "text": "Code splitting, virtualisation and Core Web Vitals monitoring to keep pages fast and responsive." },
+    { "id": "accessibility", "icon": "Accessibility", "title": "Accessible by Design", "text": "WCAG 2.2 AA practices, keyboard navigation, focus management and ARIA support." },
+    { "id": "testing", "icon": "ShieldCheck", "title": "Tested and Monitored", "text": "Automated tests with Jest, React Testing Library and Playwright, plus error tracking with Sentry." },
+    { "id": "delivery", "icon": "Zap", "title": "Efficient Delivery", "text": "Agile working, reusable building blocks and CI/CD to ship features steadily." },
+    { "id": "communication", "icon": "MessageSquare", "title": "Clear Communication", "text": "Close collaboration with designers, developers and clients, with regular progress updates." }
   ]
 }

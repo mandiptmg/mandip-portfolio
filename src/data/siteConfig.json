@@ -26,9 +26,14 @@
   },
   "social": [
     {
-      "platform": "linkedin",
-      "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/mandip-tamang"
+      "platform": "facebook",
+      "label": "Facebook",
+      "url": "https://facebook.com/YOUR_USERNAME"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://instagram.com/YOUR_USERNAME"
     },
     {
       "platform": "github",
@@ -36,9 +41,14 @@
       "url": "https://github.com/mandiptmg"
     },
     {
-      "platform": "portfolio",
-      "label": "Portfolio",
-      "url": "https://mandiptamang.vercel.app"
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/mandip-tamang"
+    },
+    {
+      "platform": "email",
+      "label": "Email",
+      "url": "mailto:mandiptamang159@gmail.com"
     }
   ]
 }

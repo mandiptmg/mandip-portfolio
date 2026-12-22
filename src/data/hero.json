@@ -1,10 +1,9 @@
 {
-  "eyebrow": "Dubai · Abu Dhabi · Across the UAE",
-  "title": "Capturing Spaces. Creating Perspectives.",
-  "subtitle": "Professional Real Estate Photography and Cinematic Visuals.",
-  "backgroundImage": "/images/hero-property.jpg",
-  "backgroundAlt": "A modern luxury villa glowing at dusk beside an infinity pool",
-  "primaryButton": { "label": "Explore Portfolio", "link": "/portfolio" },
-  "secondaryButton": { "label": "Book a Session", "link": "/contact" },
+  "eyebrow": "Dubai · United Arab Emirates",
+  "title": "Building Interfaces. Creating Experiences.",
+  "subtitle": "Front-End Developer specialising in React, TypeScript and fast, accessible web applications.",
+  "techStack": ["React", "TypeScript", "Next.js", "Tailwind CSS", "Redux Toolkit", "GraphQL"],
+  "primaryButton": { "label": "View Projects", "link": "/portfolio" },
+  "secondaryButton": { "label": "Get in Touch", "link": "/contact" },
   "scrollLabel": "Scroll"
 }

@@ -1,20 +1,20 @@
-import { useEffect, useRef, useState } from 'react';
-import { animate, useInView } from 'framer-motion';
-import Button from '@/components/common/Button';
-import LazyImage from '@/components/common/LazyImage';
-import Reveal from '@/components/common/Reveal';
-import about from '@/data/about.json';
+import { useEffect, useRef, useState } from "react";
+import { animate, useInView } from "framer-motion";
+import Button from "@/components/common/Button";
+import LazyImage from "@/components/common/LazyImage";
+import Reveal from "@/components/common/Reveal";
+import about from "@/data/about.json";
 
-function Stat({ value, suffix = '', label }) {
+function Stat({ value, suffix = "", label }) {
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: '-60px' });
+  const inView = useInView(ref, { once: true, margin: "-60px" });
   const [count, setCount] = useState(0);
 
   useEffect(() => {
     if (!inView) return undefined;
     const controls = animate(0, value, {
       duration: 2.2,
-      ease: 'easeOut',
+      ease: "easeOut",
       onUpdate: (v) => setCount(Math.round(v)),
     });
     return () => controls.stop();
@@ -23,12 +23,14 @@ function Stat({ value, suffix = '', label }) {
   return (
     <div ref={ref} className="border-t border-ink/15 pt-6 dark:border-white/15">
       <p className="font-heading text-5xl text-ink dark:text-white sm:text-6xl">
-        <span aria-label={`${value.toLocaleString('en-US')}${suffix}`}>
-          {count.toLocaleString('en-US')}
+        <span aria-label={`${value.toLocaleString("en-US")}${suffix}`}>
+          {count.toLocaleString("en-US")}
           <span className="text-accent-dark dark:text-accent">{suffix}</span>
         </span>
       </p>
-      <p className="mt-2 text-xs uppercase tracking-[0.18em] text-muted dark:text-white/55">{label}</p>
+      <p className="mt-2 text-xs uppercase tracking-[0.18em] text-muted dark:text-white/55">
+        {label}
+      </p>
     </div>
   );
 }
@@ -40,9 +42,12 @@ export default function About({ showHeading = true }) {
         <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-20">
           <Reveal className="lg:col-span-5">
             <div className="relative mx-auto max-w-md lg:max-w-none">
-              <div className="absolute -bottom-5 -right-5 h-full w-full border border-accent" aria-hidden="true" />
+              <div
+                className="absolute -bottom-5 -right-5 h-full w-full border border-accent"
+                aria-hidden="true"
+              />
               <LazyImage
-                src={about.image || '/images/photographer-portrait.jpg'}
+                src={about.image || "/images/photographer-portrait.jpg"}
                 alt={about.imageAlt}
                 width={900}
                 height={1125}
@@ -66,11 +71,18 @@ export default function About({ showHeading = true }) {
                   </h2>
                 </>
               )}
-              <p className={`${showHeading ? 'mt-6' : ''} font-heading text-2xl text-ink dark:text-white`}>{about.name}</p>
+              <p
+                className={`${showHeading ? "mt-6" : ""} font-heading text-2xl text-ink dark:text-white`}
+              >
+                {about.name}
+              </p>
               <p className="eyebrow mt-1">{about.role}</p>
             </Reveal>
 
-            <Reveal delay={0.1} className="mt-6 space-y-4 text-base leading-relaxed text-muted dark:text-white/65 sm:text-lg">
+            <Reveal
+              delay={0.1}
+              className="mt-6 space-y-4 text-base leading-relaxed text-muted dark:text-white/65 sm:text-lg"
+            >
               {about.introduction.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
@@ -80,14 +92,24 @@ export default function About({ showHeading = true }) {
               {[about.experience, about.approach].map((block) => (
                 <div key={block.title}>
                   <h3 className="text-xl">{block.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted dark:text-white/60">{block.text}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-muted dark:text-white/60">
+                    {block.text}
+                  </p>
                 </div>
               ))}
             </Reveal>
 
-            <Reveal delay={0.2} className="mt-10">
+            <Reveal delay={0.2} className="mt-10 flex items-center flex-wrap gap-4">
               <Button to={about.cta.link} variant="dark">
                 {about.cta.label}
+              </Button>
+
+              <Button
+                href={about.resume.link}
+                variant="outlineAdaptive"
+                download
+              >
+                {about.resume.label}
               </Button>
             </Reveal>
           </div>
