@@ -1,10 +1,9 @@
-
 {
   "eyebrow": "Portfolio",
   "title": "Selected Work",
   "intro": "A collection of websites and digital experiences I've developed, showcasing modern frontend development, responsive design, performance optimization and user-focused interfaces.",
-  "featuredCount": 3,
-  "categories": ["All", "Websites"],
+  "featuredCount": 6,
+  "categories": ["All", "Websites", "E-Commerce", "Web Applications"],
   "projects": [
     {
       "id": 1,
@@ -38,13 +37,42 @@
     },
     {
       "id": 4,
+      "slug": "xtremez-store",
+      "title": "Xtremez Store",
+      "category": "E-Commerce",
+      "year": 2026,
+      "website": "https://xtremez.xyz",
+      "image": "/images/project/xtremez-store.png",
+      "description": "A modern e-commerce platform designed to deliver a smooth and convenient online shopping experience. Features an organized product catalog, intuitive product browsing, engaging product presentations and responsive layouts. Designed with a focus on usability, clear navigation and a seamless shopping experience across desktop, tablet and mobile devices."
+    },
+    {
+      "id": 5,
       "slug": "himalayan-gym",
       "title": "Himalayan Gym",
       "category": "Websites",
-      "year": 2026,
+      "year": 2024,
       "website": "https://himalayan-gym.com",
       "image": "/images/project/himalayan-gym.png",
       "description": "A fitness and gym website built to present fitness services, training programs and gym information through an engaging digital experience. Features modern visual styling, structured content sections, responsive layouts and clear navigation, helping visitors explore services and connect with the gym."
-    }
+    },
+    {
+      "id": 6,
+      "slug": "inventory-management",
+      "title": "Inventory Management System",
+      "category": "Web Applications",
+      "year": 2024,
+      "website": "",
+      "image": "/images/project/inventory-management.png",
+      "description": "An inventory management application designed to simplify stock tracking and product management. Features an organized interface for managing inventory records, monitoring stock levels and maintaining product information. Built with a focus on usability, efficient workflows and responsive design across desktop, tablet and mobile devices."
+    },{
+  "id": 7,
+  "slug": "creation-soft-nepal",
+  "title": "Creation Soft Nepal Pvt. Ltd.",
+  "category": "Websites",
+  "year": 2026,
+  "website": "https://creationsoftnepal.com.np/",
+  "image": "/images/project/creation-soft-nepal.png",
+  "description": "A professional website for Creation Soft Nepal Pvt. Ltd., a technology company based in Kathmandu, Nepal. The platform represents the company's digital presence and showcases its software development capabilities, IT services, web solutions and technology offerings. Designed with a clean interface, structured content, intuitive navigation and responsive layouts to provide visitors with an accessible and user-friendly experience across desktop, tablet and mobile devices."
+}
   ]
 }
