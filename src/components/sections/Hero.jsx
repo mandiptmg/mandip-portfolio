@@ -19,9 +19,9 @@ const gridStyle = {
 
 const codeLines = [
   { key: 'name', value: `'${siteConfig.name}'` },
-  { key: 'role', value: "'Front-End Developer'" },
+  { key: 'role', value: "'Front-End/Full-Stack Developer'" },
   { key: 'location', value: "'Dubai, UAE'" },
-  { key: 'stack', value: "['React', 'TypeScript']" },
+  { key: 'stack', value: "['React', 'Laravel']" },
   { key: 'focus', value: "['Performance', 'A11y']" },
 ];
 
