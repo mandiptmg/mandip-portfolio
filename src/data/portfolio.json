@@ -73,6 +73,15 @@
   "website": "https://creationsoftnepal.com.np/",
   "image": "/images/project/creation-soft-nepal.png",
   "description": "A professional website for Creation Soft Nepal Pvt. Ltd., a technology company based in Kathmandu, Nepal. The platform represents the company's digital presence and showcases its software development capabilities, IT services, web solutions and technology offerings. Designed with a clean interface, structured content, intuitive navigation and responsive layouts to provide visitors with an accessible and user-friendly experience across desktop, tablet and mobile devices."
+},{
+  "id": 8,
+  "slug": "gentlemen-barber",
+  "title": "Gentlemen Barber",
+  "category": "Websites",
+  "year": 2026,
+  "website": "https://gentelmenbarber.vercel.app/",
+  "image": "/images/project/gentlemen-barber.png",
+  "description": "A modern and stylish barbershop website designed to showcase professional men's grooming services and create a premium online presence. Features elegant visual styling, service presentations, engaging content sections, intuitive navigation and responsive layouts. Designed to help customers explore barbering services, discover the brand and enjoy a seamless browsing experience across desktop, tablet and mobile devices."
 }
   ]
 }
