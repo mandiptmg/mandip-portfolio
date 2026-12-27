@@ -2,60 +2,49 @@
 {
   "eyebrow": "Portfolio",
   "title": "Selected Work",
-  "intro": "A selection of websites and web applications I've built, showcasing responsive design, modern frontend development and user experience.",
+  "intro": "A collection of websites and digital experiences I've developed, showcasing modern frontend development, responsive design, performance optimization and user-focused interfaces.",
   "featuredCount": 3,
   "categories": ["All", "Websites"],
   "projects": [
     {
       "id": 1,
-      "slug": "bigbproperties",
-      "title": "BigB Properties",
-      "category": "Websites",
-      "location": "Personal / Client Project",
-      "year": 2026,
-      "website": "https://bigbproperties.com",
-      "image": "/images/bigbproperties.jpg",
-      "imageAlt": "Full-page screenshot of BigB Properties website",
-      "description": "A modern and responsive real estate website.",
-      "overview": "A real estate website focused on presenting property information through a clean and user-friendly interface.",
-      "approach": "Developed a responsive interface with a focus on visual presentation, usability and smooth interactions.",
-      "gallery": [],
-      "width": 1600,
-      "height": 1067
-    },
-    {
-      "id": 2,
-      "slug": "himalayan-gym",
-      "title": "Himalayan Gym",
-      "category": "Websites",
-      "location": "Personal / Client Project",
-      "year": 2026,
-      "website": "https://himalayan-gym.com",
-      "image": "/images/himalayan-gym.jpg",
-      "imageAlt": "Full-page screenshot of Himalayan Gym website",
-      "description": "A modern fitness and gym website.",
-      "overview": "A fitness website designed to present gym services and create an engaging experience for visitors.",
-      "approach": "Developed a responsive layout with clear content sections and modern visual interactions.",
-      "gallery": [],
-      "width": 1600,
-      "height": 1067
-    },
-    {
-      "id": 3,
       "slug": "xtremez-xyz",
       "title": "Xtremez XYZ",
       "category": "Websites",
-      "location": "Personal / Client Project",
       "year": 2026,
       "website": "https://xtremez.xyz",
-      "image": "/images/xtremez-xyz.jpg",
-      "imageAlt": "Full-page screenshot of Xtremez XYZ website",
-      "description": "A responsive business website.",
-      "overview": "A website focused on delivering a modern digital presence and accessible user experience.",
-      "approach": "Developed a responsive website with attention to layout, performance and usability.",
-      "gallery": [],
-      "width": 1600,
-      "height": 1067
+      "image": "/images/project/xtremez-xyz.png",
+      "description": "A modern and responsive business website designed to establish a strong digital presence. Features a clean layout, engaging visual elements, intuitive navigation and a user-friendly experience across desktop, tablet and mobile devices."
+    },
+    {
+      "id": 2,
+      "slug": "khalifa-university",
+      "title": "Khalifa University",
+      "category": "Websites",
+      "year": 2026,
+      "website": "https://www.ku.ac.ae",
+      "image": "/images/project/ku-ac-ae.png",
+      "description": "Khalifa University is a research-intensive institution based in Abu Dhabi, UAE, specializing in science, engineering and medicine. Its digital platform presents academic programs, admissions information, research initiatives, faculty resources and campus updates through an extensive university website. The platform supports students, researchers, faculty and visitors in accessing important academic and institutional information."
+    },
+    {
+      "id": 3,
+      "slug": "bigbproperties",
+      "title": "BigB Properties",
+      "category": "Websites",
+      "year": 2026,
+      "website": "https://bigbproperties.ae/",
+      "image": "/images/project/bigbproperties.png",
+      "description": "A modern real estate website designed to showcase property listings and provide visitors with an intuitive browsing experience. Features structured property information, clean visual presentation, responsive layouts and accessible navigation to help users explore real estate opportunities across different devices."
+    },
+    {
+      "id": 4,
+      "slug": "himalayan-gym",
+      "title": "Himalayan Gym",
+      "category": "Websites",
+      "year": 2026,
+      "website": "https://himalayan-gym.com",
+      "image": "/images/project/himalayan-gym.png",
+      "description": "A fitness and gym website built to present fitness services, training programs and gym information through an engaging digital experience. Features modern visual styling, structured content sections, responsive layouts and clear navigation, helping visitors explore services and connect with the gym."
     }
   ]
 }
